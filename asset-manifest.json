@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/pantry-app/static/css/main.a850206d.css",
+    "main.js": "/pantry-app/static/js/main.6ad950de.js",
+    "static/js/453.3730e086.chunk.js": "/pantry-app/static/js/453.3730e086.chunk.js",
+    "index.html": "/pantry-app/index.html",
+    "main.a850206d.css.map": "/pantry-app/static/css/main.a850206d.css.map",
+    "main.6ad950de.js.map": "/pantry-app/static/js/main.6ad950de.js.map",
+    "453.3730e086.chunk.js.map": "/pantry-app/static/js/453.3730e086.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a850206d.css",
+    "static/js/main.6ad950de.js"
+  ]
+}
